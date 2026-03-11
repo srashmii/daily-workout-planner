@@ -1,0 +1,7 @@
+streamlit
+openai
+requests
+Pillow
+beautifulsoup4
+lxml
+playwright
